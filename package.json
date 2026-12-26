@@ -1,0 +1,23 @@
+{
+  "name": "office-walk",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio",
+    "render": "remotion render OfficeWalk out/office-walk.mp4",
+    "check": "tsx scripts/check-walk.ts",
+    "sfx": "tsx scripts/boiler-audio.ts"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.547",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.547"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^18.3.32",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
